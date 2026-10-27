@@ -1,0 +1,52 @@
+
+<article class="project-item">	 <h2>Variable Stiffness Robot Fingers via Differential Spiral Joints</h2><img
+	class="profile-pic"
+	src=img/VSA_fingers.jpgalt="Variable Stiffness Robot Fingers via Differential Spiral Joints/>
+<article class="project-item">	 <h2>Beetleweight Battlebot</h2><img
+	class="profile-pic"
+	src=img/battlebot.jpgalt="Beetleweight Battlebot/>
+<article class="project-item">	 <h2>Autonomous Mini Basketball Robot</h2><img
+	class="profile-pic"
+	src=img/basketball_bot.jpgalt="Autonomous Mini Basketball Robot/>
+<article class="project-item">	 <h2>California Native Plant Coasters</h2><img
+	class="profile-pic"
+	src=img/plant_coasters.jpgalt="California Native Plant Coasters/>
+<article class="project-item">	 <h2>Dice</h2><img
+	class="profile-pic"
+	src=img/dice.jpgalt="Dice/>
+<article class="project-item">	 <h2>3D Printers</h2><img
+	class="profile-pic"
+	src=img/3D_printers.jpgalt="3D Printers/>
+<article class="project-item">	 <h2>Conway's Game of Life</h2><img
+	class="profile-pic"
+	src=img/conway.jpgalt="Conway's Game of Life/>
+<article class="project-item">	 <h2>Graphics Projects</h2><img
+	class="profile-pic"
+	src=img/graphics.jpgalt="Graphics Projects/>
+<article class="project-item">	 <h2>Robot Mechanism Design</h2><img
+	class="profile-pic"
+	src=img/RMD.jpgalt="Robot Mechanism Design/>
+<article class="project-item">	 <h2>Topographic Mini-maps</h2><img
+	class="profile-pic"
+	src=img/Topo_maps.jpgalt="Topographic Mini-maps/>
+<article class="project-item">	 <h2>LED Dot Matrix Controller</h2><img
+	class="profile-pic"
+	src=img/LED_matrix.jpgalt="LED Dot Matrix Controller/>
+<article class="project-item">	 <h2>CNC Mill</h2><img
+	class="profile-pic"
+	src=img/CNC_mill.jpgalt="CNC Mill/>
+<article class="project-item">	 <h2>Stamps & Coins</h2><img
+	class="profile-pic"
+	src=img/coins_stamps.jpgalt="Stamps & Coins/>
+<article class="project-item">	 <h2>Custom Video Game (Super Heist)</h2><img
+	class="profile-pic"
+	src=img/super_heist.jpgalt="Custom Video Game (Super Heist)/>
+<article class="project-item">	 <h2>8020 Locking Slider</h2><img
+	class="profile-pic"
+	src=img/8020_slider.jpgalt="8020 Locking Slider/>
+<article class="project-item">	 <h2>Pwnagotchi</h2><img
+	class="profile-pic"
+	src=img/pwnagotchi.jpgalt="Pwnagotchi/>
+<article class="project-item">	 <h2>Audio Cooling System</h2><img
+	class="profile-pic"
+	src=img/amp_cooler.jpgalt="Audio Cooling System/>

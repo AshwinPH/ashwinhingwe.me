@@ -1,0 +1,53 @@
+Statement of Purpose
+
+
+Objectives:
+1. convince a faculty committee that you are qualified for their program and that you are a good fit for their program's focus and goals
+2. show a select group of skills and experiences that convey your scientific and technical accomplishments and interests
+3. include concrete and quantitative experiences, accomplishments, and qualifications
+4. adhere to the length and formatting guidelines of the program to which you are applying (usually no more than 2 pages)
+
+Sections:
+
+1. (quarter page)
+	- Who am I as a researcher?
+	- What drives me?
+	- What do I want to research and accomplish?
+2. (1.25 pages) Experience + Meaning + Match
+	- What have I learned and accomplished?
+	- Why does it matter?
+	- How does it make me a good fit for the institution?
+3. (0.25 pages)
+	- Which professors do you want to work with? 
+	- Projects or research directions?
+4. (0.25 pages)
+	- Career Goals
+
+
+Who am I as a researcher? (Ideas)
+- CCEE Framework?
+	- Character: I take ownership and communicate the reality, and I know when to ask for help
+	- Capacity: I am not afraid to tackle "impossible" problems. I can flex interdisciplinary skills and pursue depth of understanding
+	- Energy: I'm very passionate about what I do and I put a lot of time and effort into my work to make it the best it can be
+	- Experience: I've managed people and projects in the industry, and won't need a lot of handholding to get work done and collaborate with others
+- I'm a very curious person - I want to know how everything works and I want to use that knowledge to solve difficult problems.
+
+What drives me?
+- Continuous Self-Improvement. I always want to be learning what I don't know, and what I do know, I want to expand, strengthen, and apply through practice. I believe that through pursuing a PhD I can train myself to systematically approach complex research problems, and that is a skill that can scarcely be developed elsewhere
+- Using high-level engineering to solve problems. I love tinkering as a hobby, but if I haven't used math or physics to achieve a good result, I don't get much fulfillment out of work. In industry, I found that quick "good enough" results are preferred over carefully thought out, calculated, and optimized work. There's value in producing results quickly, so I want to become so proficient in utilizing first-principles thinking and in-depth analysis that I can still produce work that I can be really proud of without blowing past deadlines.
+
+What do I want to research and accomplish?
+- I want to implement feedback control systems in order to improve the performance of precision systems. A core value of mine is dedication to improving the lives of others. In that vein, the preference of systems is surgical robotics. However, the strength of feedback controls lies in its versatility. I have no doubt that I could as easily plunge into research of materials, biomechanics, optics, or heat transfer just as I would in robotics.
+- I hope to leverage my interdisciplinary foundation to immediately contribute to ongoing research problems, then incorporate learnings as a researcher to explore new problems or approaches to problems.
+
+
+Experience + Meaning + Match (Ideas)
+- Intuitive Work
+	- Surgical Instruments
+	- Stapling
+	- Tissue Mechanics
+- Reneu Robotics Work
+	- VSA Paper
+	- Haiyun's Papers
+
+
